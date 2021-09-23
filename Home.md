@@ -43,13 +43,13 @@ Se requiere replicar al juego Crazy Breakout desarrollado por Steve Wozniak en 1
 Además un bloque tiene una probabilidad determinada de contener una sorpresa que cambiará algunas dinámicas del juego en sí. Las sorpresas se listan a continuación:
 
 1. Aumento Velocidad
-Aumenta la velocidad de las bolas que estén en juego
+* Aumenta la velocidad de las bolas que estén en juego
 2. Disminución de velocidad
-Disminuye la velocidad de las bolas que estén en juego
+* Disminuye la velocidad de las bolas que estén en juego
 3. Aumento de la barra
-Aumenta la longitud de la barra del jugador
+* Aumenta la longitud de la barra del jugador
 4. Disminución de la barra
-Disminuye la longitud de la barra del jugador
+* Disminuye la longitud de la barra del jugador
 
 El juego debe desarrollarse en dos bloques principales, uno servidor que manejará toda la logística y uno cliente que será con el que interactúa el usuario directamente.
 
@@ -70,13 +70,13 @@ Se implementó una matriz para archivar los bloques, con esto se sobre entiende 
 1. Cliente
 
 2. Server
-### Creador de Matriz de Bloques
+* Creador de Matriz de Bloques
 Es un algoritmo que se encarga de crear la matriz que contiene a los bloques, de manera aleatoria elige los tipos de bloques, cuando se crea un bloque profundo, se asegura de que todos los que están directamente por encima de él sean bloques internos. 
 
-### Algoritmo para definir sorpresa
+* Algoritmo para definir sorpresa
 Es un algoritmo que define la probabilidad de un bloque de que contener una sorpresa y también cuaal contendrá. Para ello genera un numero aleatorio del 1-4, si el núumero es igual a 1, (probabilidad del 25%) el bloque contendrá una sorpresa, despu{es se generará de nuevo un número del 1-4,dependiendo del digito en que resulte tendrá una determinada sorpresa.
 
-### Comunicador con el cliente
+* Comunicador con el cliente
 Es un algoritmo que está a la espera permanente de un mensaje del cliente, después una clase determinada del jugador se encargará de interpretar estos mensajes. Hechos los cambios en el servidor en base a la información obtenida del cliente, enviará un mensaje al cliente acerca de esos cambios.
 
 ## Problemas encontrados 
