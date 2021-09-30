@@ -19,6 +19,8 @@ Grupo 1
 
 ## Jira
 
+[Planificación y Administración del proyecto](https://team-1631656380330.atlassian.net/jira/software/projects/PICB/boards/1)
+
 ## Descripción del problema
 
 Se requiere replicar al juego Crazy Breakout desarrollado por Steve Wozniak en 1976. El juego consiste en una pelota que debe de golpear bloques, para ello el jugador cuenta con una barra para evitar que la pelota caiga al fondo. El objetivo principal es eliminar todos los bloques, conforme pasa el tiempo se agregan mas pelotas y estas aumentan de velocidad. Cada vez que se pierde una pelota la barra disminuye, el jugador pierde cuando no tenga más pelotas o cuando la barra disminuya al mínimo. Adicionalmente se cuenta con distintos tipos de bloque, cada uno tiene una vida, puntaje y características diferentes. Los tipos de bloques y sus características se listan a continuación:
