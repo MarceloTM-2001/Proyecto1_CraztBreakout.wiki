@@ -57,6 +57,8 @@ El juego debe desarrollarse en dos bloques principales, uno servidor que manejar
 
 ## Diagrama de Clases
 
+![](https://ibb.co/8r5Ytx0)
+
 ## Descripción de las Estructuras de Datos desarrolladas
 
 ### Listas enlazadas
